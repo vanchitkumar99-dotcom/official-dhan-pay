@@ -1,164 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DhanPay Official | Official Telegram Community</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Poppins & Montserrat -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        poppins: ['Poppins', 'sans-serif'],
-                        montserrat: ['Montserrat', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            orange: '#FF6A00',
-                            amber: '#FFA500',
-                            gold: '#FFD700',
-                            dark: '#0a0a0a',
-                            surface: '#141414',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        /* Base dark sleek gradient background */
-        body {
-            background: radial-gradient(circle at 50% 0%, #241200 0%, #121212 40%, #0a0a0a 100%);
-            color: #ffffff;
-            font-family: 'Poppins', sans-serif;
-            overflow-x: hidden;
-        }
-
-        /* Subtle grid pattern overlay */
-        .bg-grid {
-            background-image: 
-                linear-gradient(to right, rgba(255, 165, 0, 0.04) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 165, 0, 0.04) 1px, transparent 1px);
-            background-size: 40px 40px;
-        }
-
-        /* Gradient text for headline */
-        .text-gradient {
-            background: linear-gradient(135deg, #FFFFFF 0%, #FFD700 45%, #FF6A00 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        /* Glowing CTA Button Pulse Animation */
-        @keyframes pulse-glow {
-            0%, 100% {
-                box-shadow: 0 0 20px rgba(255, 106, 0, 0.55), 0 0 40px rgba(255, 165, 0, 0.25);
-                transform: scale(1);
-            }
-            50% {
-                box-shadow: 0 0 32px rgba(255, 106, 0, 0.85), 0 0 60px rgba(255, 215, 0, 0.35);
-                transform: scale(1.02);
-            }
-        }
-
-        .btn-glow {
-            background: linear-gradient(90deg, #FF6A00 0%, #FFA500 50%, #FF6A00 100%);
-            background-size: 200% auto;
-            animation: pulse-glow 2.5s infinite ease-in-out;
-            transition: all 0.3s ease;
-        }
-
-        .btn-glow:hover {
-            background-position: right center;
-            transform: translateY(-2px) scale(1.03);
-        }
-
-        /* Logo floating & glow animation */
-        @keyframes logo-float {
-            0%, 100% {
-                transform: translateY(0px);
-                filter: drop-shadow(0 0 20px rgba(255, 106, 0, 0.5));
-            }
-            50% {
-                transform: translateY(-6px);
-                filter: drop-shadow(0 0 34px rgba(255, 165, 0, 0.75));
-            }
-        }
-
-        .logo-animate {
-            animation: logo-float 4s ease-in-out infinite;
-        }
-
-        /* Glassmorphism cards */
-        .glass-card {
-            background: rgba(20, 20, 20, 0.65);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 165, 0, 0.16);
-            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .glass-card:hover {
-            transform: translateY(-5px);
-            border-color: rgba(255, 165, 0, 0.45);
-            box-shadow: 0 12px 30px -10px rgba(255, 106, 0, 0.25);
-        }
-
-        /* Smooth fade-in on scroll */
-        .reveal {
-            opacity: 0;
-            transform: translateY(22px);
-            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
-    <!-- Meta Pixel Code -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1485281909736353');
-    fbq('track', 'PageView');
-    </script>
-    <!-- End Meta Pixel Code -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#202020">
+  <title>DhanPay Official | Join Telegram</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 18px;
+      background: #202020;
+      color: #f7f7f7;
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: center;
+    }
+    .channel { width: 100%; max-width: 520px; }
+    .logo-wrap { width: 220px; height: 220px; margin: 0 auto 34px; }
+    .brand-logo { display: block; width: 100%; height: 100%; }
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 7vw, 48px);
+      line-height: 1.18;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: -1.2px;
+    }
+    .subscribers {
+      margin: 18px 0 48px;
+      color: #929292;
+      font-size: 27px;
+      font-weight: 500;
+    }
+    .join {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 294px;
+      min-height: 84px;
+      padding: 18px 34px;
+      border-radius: 999px;
+      background: #229ed9;
+      color: #fff;
+      text-decoration: none;
+      font-size: 25px;
+      font-weight: 700;
+      transition: background .2s ease, transform .2s ease;
+    }
+    .join:hover { background: #168ac2; transform: translateY(-2px); }
+    .join:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    @media (max-width: 480px) {
+      .logo-wrap { width: 190px; height: 190px; margin-bottom: 28px; }
+      .subscribers { font-size: 23px; margin: 14px 0 38px; }
+      .join { min-width: 250px; min-height: 72px; font-size: 22px; }
+    }
+  </style>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1485281909736353');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
 </head>
-<body class="min-h-screen flex flex-col bg-grid relative selection:bg-orange-500 selection:text-white">
-
-    <noscript><img height="1" width="1" style="display:none"
+<body>
+  <noscript><img height="1" width="1" style="display:none"
     src="https://www.facebook.com/tr?id=1485281909736353&ev=PageView&noscript=1"
-    /></noscript>
-
-    <!-- Ambient top glow orb -->
-    <div class="pointer-events-none fixed top-[-120px] left-1/2 -translate-x-1/2 w-[520px] h-[320px] bg-orange-500/20 blur-[120px] rounded-full z-0"></div>
-
-    <!-- Main Container -->
-    <main class="relative z-10 flex-grow">
-
-        <!-- 1. Hero Section -->
-        <section class="max-w-4xl mx-auto px-5 pt-14 pb-16 sm:pt-20 sm:pb-20 text-center">
-            
-            <!-- Custom SVG DhanPay Official Badge Logo -->
-            <div class="flex justify-center mb-7">
-                <div class="logo-animate relative w-36 h-36 sm:w-44 sm:h-44">
-                    <svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+  /></noscript>
+  <main class="channel">
+    <div class="logo-wrap"><svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" class="brand-logo">
                         <defs>
                             <!-- Outer glowing ring gradient -->
                             <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -206,191 +127,10 @@
                         <text x="120" y="177" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="900" font-size="34" letter-spacing="-0.5">
                             <tspan fill="#FFFFFF">Dhan</tspan><tspan fill="url(#dGrad)">Pay</tspan>
                         </text>
-                    </svg>
-                </div>
-            </div>
-
-            <!-- Headline with Verified Badge -->
-            <div class="inline-flex items-center justify-center gap-2.5 sm:gap-3 mb-4">
-                <h1 class="font-montserrat text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-gradient">
-                    DhanPay Official
-                </h1>
-                <!-- Verified Checkmark Badge -->
-                <span class="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-tr from-sky-500 to-blue-400 shadow-lg shadow-sky-500/30 flex-shrink-0" title="Official Verified Community">
-                    <svg class="w-4 h-4 sm:w-5 sm:h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="20 6 9 17 4 12"></polyline>
-                    </svg>
-                </span>
-            </div>
-
-            <!-- Compliant Subheadline -->
-            <p class="max-w-xl mx-auto text-base sm:text-lg text-neutral-300 leading-relaxed mb-9">
-                Join our official Telegram community for daily updates, fast guides, and helpful digital insights.
-            </p>
-
-            <!-- Primary CTA Button -->
-            <div class="flex flex-col items-center justify-center gap-4">
-                <a href="https://t.me/+whWlTxWT_zA3MmI1" target="_blank" rel="noopener noreferrer"
-                   class="btn-glow inline-flex items-center justify-center gap-3 w-full sm:w-auto px-8 sm:px-11 py-4 rounded-full text-neutral-950 font-montserrat font-extrabold text-base sm:text-lg tracking-wide shadow-xl">
-                    <!-- Telegram Paper-Plane Icon -->
-                    <svg class="w-6 h-6 text-neutral-950" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-                    </svg>
-                    <span>JOIN TELEGRAM CHANNEL</span>
-                </a>
-
-                <!-- Trust Pill -->
-                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-orange-500/25 text-xs sm:text-sm text-amber-200/90 font-medium">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    100% Free to Join &nbsp;•&nbsp; Instant Access
-                </div>
-            </div>
-        </section>
-
-        <!-- 2. Features / Why Join Section -->
-        <section class="max-w-5xl mx-auto px-5 py-12 sm:py-16 reveal">
-            <div class="text-center mb-10">
-                <h2 class="font-montserrat text-2xl sm:text-3xl font-bold text-white mb-2">
-                    Why Join <span class="text-orange-400">DhanPay Official</span>?
-                </h2>
-                <p class="text-sm sm:text-base text-neutral-400">Stay informed with curated content delivered straight to your phone.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
-                <!-- Card 1: Instant Updates -->
-                <div class="glass-card rounded-2xl p-6 sm:p-7 text-center sm:text-left">
-                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500/20 to-amber-500/10 border border-orange-500/30 text-orange-400 mb-5">
-                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                        </svg>
-                    </div>
-                    <h3 class="font-montserrat text-lg font-bold text-white mb-2">Instant Updates</h3>
-                    <p class="text-sm text-neutral-300 leading-relaxed">
-                        Get notified first with real-time updates directly on Telegram.
-                    </p>
-                </div>
-
-                <!-- Card 2: Step-by-Step Guides -->
-                <div class="glass-card rounded-2xl p-6 sm:p-7 text-center sm:text-left">
-                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500/20 to-yellow-500/10 border border-amber-500/30 text-amber-400 mb-5">
-                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-                        </svg>
-                    </div>
-                    <h3 class="font-montserrat text-lg font-bold text-white mb-2">Step-by-Step Guides</h3>
-                    <p class="text-sm text-neutral-300 leading-relaxed">
-                        Easy-to-follow tips and clear information shared regularly.
-                    </p>
-                </div>
-
-                <!-- Card 3: Official Community -->
-                <div class="glass-card rounded-2xl p-6 sm:p-7 text-center sm:text-left">
-                    <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-500/20 to-orange-500/10 border border-yellow-500/30 text-yellow-400 mb-5">
-                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                            <polyline points="9 12 11 14 15 10"></polyline>
-                        </svg>
-                    </div>
-                    <h3 class="font-montserrat text-lg font-bold text-white mb-2">Official Community</h3>
-                    <p class="text-sm text-neutral-300 leading-relaxed">
-                        Direct access to verified announcements without spam.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. Simple 3-Step How to Join Section -->
-        <section class="max-w-4xl mx-auto px-5 py-10 sm:py-14 reveal">
-            <div class="glass-card rounded-3xl p-7 sm:p-10">
-                <h2 class="font-montserrat text-2xl sm:text-3xl font-bold text-center text-white mb-8">
-                    How to Join in <span class="text-amber-400">3 Simple Steps</span>
-                </h2>
-
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center">
-                    <!-- Step 1 -->
-                    <div class="flex flex-col items-center">
-                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 text-neutral-950 font-montserrat font-black text-xl flex items-center justify-center shadow-lg shadow-orange-500/30 mb-3">
-                            1
-                        </div>
-                        <h3 class="font-semibold text-white text-base mb-1">Tap the button below</h3>
-                        <p class="text-xs text-neutral-400">Click any Join button on this page</p>
-                    </div>
-
-                    <!-- Step 2 -->
-                    <div class="flex flex-col items-center">
-                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 text-neutral-950 font-montserrat font-black text-xl flex items-center justify-center shadow-lg shadow-orange-500/30 mb-3">
-                            2
-                        </div>
-                        <h3 class="font-semibold text-white text-base mb-1">Open in Telegram app</h3>
-                        <p class="text-xs text-neutral-400">Automatically redirects to Telegram</p>
-                    </div>
-
-                    <!-- Step 3 -->
-                    <div class="flex flex-col items-center">
-                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-orange-500 to-amber-500 text-neutral-950 font-montserrat font-black text-xl flex items-center justify-center shadow-lg shadow-orange-500/30 mb-3">
-                            3
-                        </div>
-                        <h3 class="font-semibold text-white text-base mb-1">Click 'Join Channel'</h3>
-                        <p class="text-xs text-neutral-400">Start receiving instant updates</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. Secondary CTA Banner -->
-        <section class="max-w-4xl mx-auto px-5 pt-6 pb-16 sm:pb-20 reveal">
-            <div class="relative overflow-hidden rounded-3xl border border-orange-500/30 bg-gradient-to-br from-orange-950/60 via-[#16100a] to-neutral-950 p-8 sm:p-12 text-center shadow-2xl">
-                <!-- Decorative subtle glow -->
-                <div class="pointer-events-none absolute -top-16 -right-16 w-48 h-48 bg-orange-500/20 blur-3xl rounded-full"></div>
-                <div class="pointer-events-none absolute -bottom-16 -left-16 w-48 h-48 bg-amber-500/15 blur-3xl rounded-full"></div>
-
-                <h2 class="relative z-10 font-montserrat text-2xl sm:text-3xl font-extrabold text-white mb-3">
-                    Ready to Get Started?
-                </h2>
-                <p class="relative z-10 text-sm sm:text-base text-neutral-300 max-w-lg mx-auto mb-7">
-                    Join the DhanPay Official Telegram channel now and stay updated with every new post and guide.
-                </p>
-
-                <a href="https://t.me/+whWlTxWT_zA3MmI1" target="_blank" rel="noopener noreferrer"
-                   class="relative z-10 btn-glow inline-flex items-center justify-center gap-3 w-full sm:w-auto px-9 py-4 rounded-full text-neutral-950 font-montserrat font-extrabold text-base tracking-wide">
-                    <svg class="w-5 h-5 text-neutral-950" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-                    </svg>
-                    <span>JOIN TELEGRAM CHANNEL</span>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <!-- 5. Clean Compliant Footer -->
-    <footer class="relative z-10 border-t border-white/10 bg-black/40">
-        <div class="max-w-4xl mx-auto px-5 py-6 text-center">
-            <p class="text-xs sm:text-sm text-neutral-400">
-                © 2026 DhanPay Official. This is an informational Telegram community.
-            </p>
-        </div>
-    </footer>
-
-    <!-- Lightweight JS for smooth scroll reveal -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const reveals = document.querySelectorAll('.reveal');
-            
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('active');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, {
-                threshold: 0.12,
-                rootMargin: '0px 0px -30px 0px'
-            });
-
-            reveals.forEach(el => observer.observe(el));
-        });
-    </script>
+                    </svg></div>
+    <h1>DhanPay Official</h1>
+    <p class="subscribers">1 subscriber</p>
+    <a class="join" href="https://t.me/+whWlTxWT_zA3MmI1" target="_blank" rel="noopener noreferrer">JOIN CHANNEL</a>
+  </main>
 </body>
 </html>
